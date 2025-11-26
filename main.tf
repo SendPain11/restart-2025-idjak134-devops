@@ -70,7 +70,7 @@ user_data = <<-EOF
               sudo chown ec2-user .
               git clone https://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@github.com/SendPain11/restart-2025-idjak134-devops.git
               rm -f /var/www/html/index.html
-              cp /var/www/html/restart-2025-idjak34-devops/hello.html /var/www/html/index.html
+              cp /var/www/html/restart-2025-idjak134-devops/hello.html /var/www/html/index.html
               sudo rm -rf restart-2025-idjak134-devops
               EOF
 }
