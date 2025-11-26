@@ -47,7 +47,20 @@ resource "aws_instance" "challenge" {
     Name = "AWSrestart"
   }
 
-  user_data = <<-EOF
+#  user_data = <<-EOF
+              #!/bin/bash
+#              yum update -y
+#              yum install -y httpd git
+#              systemctl start httpd
+#              systemctl enable httpd
+#              cd /var/www/html
+#              sudo chown ec2-user .
+#              git clone https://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@github.com/zavfake/restart-devops-challenge.git
+#              sudo cp restart-devops-challenge/hello.html #/var/www/html/index.html
+#              sudo rm -rf restart-devops-challenge
+#              EOF
+
+user_data = <<-EOF
               #!/bin/bash
               yum update -y
               yum install -y httpd git
@@ -55,9 +68,10 @@ resource "aws_instance" "challenge" {
               systemctl enable httpd
               cd /var/www/html
               sudo chown ec2-user .
-              git clone https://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@github.com/zavfake/restart-devops-challenge.git
-              sudo cp restart-devops-challenge/hello.html /var/www/html/index.html
-              sudo rm -rf restart-devops-challenge
+              git clone https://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@github.com/SendPain11/restart-2025-idjak134-devops.git
+              rm -f /var/www/html/index.html
+              cp /var/www/html/restart-2025-idjak34-devops/hello.html /var/www/html/index.html
+              sudo rm -rf restart-2025-idjak134-devops
               EOF
 }
 
