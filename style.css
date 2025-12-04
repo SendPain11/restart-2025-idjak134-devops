@@ -1,11 +1,11 @@
 /* Styling Global dan Latar Belakang */
 body {
-    /* Latar belakang gelap, dalam, dan bertekstur */
-    background: #0d0c1d; /* Warna dasar sangat gelap */
-    color: #f0f8ff; 
-    font-family: 'Orbitron', sans-serif; /* Font futuristik */
+    /* Latar belakang gradien yang dalam dan elegan */
+    background: linear-gradient(135deg, #100b21 0%, #2c0b5e 100%);
+    color: #e6e6fa; /* Lavender terang */
+    font-family: 'Poppins', sans-serif;
     margin: 0;
-    padding: 0;
+    padding: 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -15,79 +15,111 @@ body {
 }
 
 .container {
-    width: 95%;
-    max-width: 700px;
-    padding: 20px;
+    width: 100%;
+    max-width: 800px;
 }
 
-/* --- Efek Glassmorphism Card Utama --- */
-.main-card {
-    background: rgba(255, 255, 255, 0.05); /* Latar belakang sangat transparan */
-    border-radius: 25px;
-    border: 1px solid rgba(170, 255, 255, 0.1); /* Border tipis, berkilau */
-    padding: 40px 30px;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
-    backdrop-filter: blur(10px); /* Kunci efek Glassmorphism (kaca buram) */
-    -webkit-backdrop-filter: blur(10px);
-    margin-bottom: 30px;
-}
-
-/* --- Typography Neon / Glowing --- */
-
-.neon-title {
-    font-size: 2.2em;
-    font-weight: 700;
-    color: #8cfffd; /* Biru Neon */
-    text-shadow: 
-        0 0 5px #8cfffd,
-        0 0 10px #8cfffd,
-        0 0 20px #8cfffd,
-        0 0 40px #00ffff; /* Efek glow */
-    margin-bottom: 5px;
-}
-
-.neon-subtitle {
-    font-size: 1.2em;
-    font-weight: 500;
-    color: #c9a7ff; /* Ungu Neon */
-    text-shadow: 
-        0 0 5px #c9a7ff,
-        0 0 10px #c9a7ff;
-    margin-top: 5px;
-    margin-bottom: 30px;
-}
-
-/* --- Status Box & Glow --- */
-.status-box {
-    background: rgba(10, 20, 40, 0.8); /* Latar belakang status yang kontras */
+/* --- Header & Title Glow --- */
+.header-card {
+    background: rgba(255, 255, 255, 0.05);
     border-radius: 15px;
-    padding: 20px;
-    border: 2px solid #32cd32; /* Border Hijau Neon */
-    margin-top: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px); /* Efek Glassmorphism */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.glow-title {
+    color: #a0c4ff;
+    text-shadow: 0 0 10px #a0c4ff, 0 0 20px #a0c4ff;
+    font-size: 2.2em;
+    font-weight: 800;
+}
+
+.glow-subtitle {
+    color: #c9a7ff;
+    text-shadow: 0 0 5px #c9a7ff;
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* --- Status CI/CD --- */
+.status-indicator {
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin: 20px auto;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.success {
+    background: linear-gradient(45deg, #4CAF50, #8BC34A);
+    color: white;
+}
+
+.status-icon {
+    font-size: 1.5em;
+    margin-right: 10px;
 }
 
 .status-text {
-    font-size: 2.8em;
-    font-weight: bold;
-    color: #32cd32; /* Lime Green */
+    font-size: 1.5em;
+    margin: 0;
 }
 
-.success-glow {
-    text-shadow: 
-        0 0 5px #32cd32,
-        0 0 10px #32cd32,
-        0 0 20px #32cd32;
+.update-info {
+    font-size: 1em;
+    color: #bbdefb;
+    margin-top: -10px;
 }
 
-.status-subtext {
-    font-size: 1.2em;
-    color: #e0f8f8;
-    margin-top: 10px;
+/* --- Kartu Interaktif (Interactivity) --- */
+.interactive-cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 40px;
 }
 
-/* --- Footer --- */
+.interactive-card {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; /* Transisi untuk interaksi */
+    cursor: pointer;
+}
+
+/* Efek Hover CSS Interaktif */
+.interactive-card:hover {
+    transform: translateY(-5px) scale(1.02); /* Sedikit naik dan membesar */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6), 0 0 20px #a0c4ff; /* Glow pada hover */
+    border-color: #a0c4ff;
+}
+
+.card-button {
+    background-color: #a0c4ff;
+    color: #100b21;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.card-button:hover {
+    background-color: #c9a7ff;
+}
+
 .footer {
-    color: rgba(255, 255, 255, 0.6);
+    margin-top: 50px;
+    color: rgba(255, 255, 255, 0.5);
     font-size: 0.8em;
-    margin-top: 20px;
 }
