@@ -1,0 +1,72 @@
+/* Styling Global dan Latar Belakang */
+body {
+    /* Latar belakang gelap kebiruan/ungu */
+    background: linear-gradient(135deg, #0f1c3f 0%, #1a3a69 100%);
+    color: #e3f2fd; /* Warna teks sangat terang */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    padding: 30px;
+}
+
+/* Efek Glowing pada Teks Penting */
+.glowing-text {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #4fc3f7; /* Biru muda */
+    text-shadow: 
+        0 0 5px #4fc3f7,
+        0 0 15px #4fc3f7,
+        0 0 30px #03a9f4; /* Efek neon/glow */
+    animation: glow-pulse 2s infinite alternate;
+    margin: 10px 0;
+}
+
+@keyframes glow-pulse {
+    from { text-shadow: 0 0 5px #4fc3f7, 0 0 10px #4fc3f7; }
+    to { text-shadow: 0 0 10px #03a9f4, 0 0 25px #03a9f4, 0 0 40px #03a9f4; }
+}
+
+/* Styling Card Sukses */
+.card {
+    background-color: rgba(255, 255, 255, 0.1); /* Latar belakang transparan */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px); /* Efek blur kaca (Glassmorphism) */
+}
+
+.success-box {
+    background: linear-gradient(145deg, rgba(76, 175, 80, 0.8), rgba(139, 195, 74, 0.8)); /* Gradient hijau solid transparan */
+    color: white;
+    border: 3px solid #66bb6a;
+}
+
+.success-message {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.update-message {
+    font-size: 1.5em;
+    color: #e0f7fa;
+}
+
+.footer {
+    margin-top: 50px;
+    color: #90a4ae;
+    font-size: 0.9em;
+}
