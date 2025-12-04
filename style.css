@@ -1,12 +1,13 @@
 /* Styling Global dan Latar Belakang */
 body {
-    /* Latar belakang gelap kebiruan/ungu */
-    background: linear-gradient(135deg, #0f1c3f 0%, #1a3a69 100%);
-    color: #e3f2fd; /* Warna teks sangat terang */
-    font-family: 'Poppins', sans-serif;
+    /* Latar belakang gelap, dalam, dan bertekstur */
+    background: #0d0c1d; /* Warna dasar sangat gelap */
+    color: #f0f8ff; 
+    font-family: 'Orbitron', sans-serif; /* Font futuristik */
     margin: 0;
     padding: 0;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
@@ -14,59 +15,79 @@ body {
 }
 
 .container {
-    width: 90%;
-    max-width: 900px;
-    padding: 30px;
+    width: 95%;
+    max-width: 700px;
+    padding: 20px;
 }
 
-/* Efek Glowing pada Teks Penting */
-.glowing-text {
-    font-size: 2.5em;
+/* --- Efek Glassmorphism Card Utama --- */
+.main-card {
+    background: rgba(255, 255, 255, 0.05); /* Latar belakang sangat transparan */
+    border-radius: 25px;
+    border: 1px solid rgba(170, 255, 255, 0.1); /* Border tipis, berkilau */
+    padding: 40px 30px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px); /* Kunci efek Glassmorphism (kaca buram) */
+    -webkit-backdrop-filter: blur(10px);
+    margin-bottom: 30px;
+}
+
+/* --- Typography Neon / Glowing --- */
+
+.neon-title {
+    font-size: 2.2em;
     font-weight: 700;
-    color: #4fc3f7; /* Biru muda */
+    color: #8cfffd; /* Biru Neon */
     text-shadow: 
-        0 0 5px #4fc3f7,
-        0 0 15px #4fc3f7,
-        0 0 30px #03a9f4; /* Efek neon/glow */
-    animation: glow-pulse 2s infinite alternate;
-    margin: 10px 0;
+        0 0 5px #8cfffd,
+        0 0 10px #8cfffd,
+        0 0 20px #8cfffd,
+        0 0 40px #00ffff; /* Efek glow */
+    margin-bottom: 5px;
 }
 
-@keyframes glow-pulse {
-    from { text-shadow: 0 0 5px #4fc3f7, 0 0 10px #4fc3f7; }
-    to { text-shadow: 0 0 10px #03a9f4, 0 0 25px #03a9f4, 0 0 40px #03a9f4; }
+.neon-subtitle {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #c9a7ff; /* Ungu Neon */
+    text-shadow: 
+        0 0 5px #c9a7ff,
+        0 0 10px #c9a7ff;
+    margin-top: 5px;
+    margin-bottom: 30px;
 }
 
-/* Styling Card Sukses */
-.card {
-    background-color: rgba(255, 255, 255, 0.1); /* Latar belakang transparan */
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 20px;
-    padding: 30px;
-    margin: 40px auto;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
-    backdrop-filter: blur(8px); /* Efek blur kaca (Glassmorphism) */
+/* --- Status Box & Glow --- */
+.status-box {
+    background: rgba(10, 20, 40, 0.8); /* Latar belakang status yang kontras */
+    border-radius: 15px;
+    padding: 20px;
+    border: 2px solid #32cd32; /* Border Hijau Neon */
+    margin-top: 30px;
 }
 
-.success-box {
-    background: linear-gradient(145deg, rgba(76, 175, 80, 0.8), rgba(139, 195, 74, 0.8)); /* Gradient hijau solid transparan */
-    color: white;
-    border: 3px solid #66bb6a;
-}
-
-.success-message {
-    font-size: 2.5em;
+.status-text {
+    font-size: 2.8em;
     font-weight: bold;
-    margin-bottom: 10px;
+    color: #32cd32; /* Lime Green */
 }
 
-.update-message {
-    font-size: 1.5em;
-    color: #e0f7fa;
+.success-glow {
+    text-shadow: 
+        0 0 5px #32cd32,
+        0 0 10px #32cd32,
+        0 0 20px #32cd32;
 }
 
+.status-subtext {
+    font-size: 1.2em;
+    color: #e0f8f8;
+    margin-top: 10px;
+}
+
+/* --- Footer --- */
 .footer {
-    margin-top: 50px;
-    color: #90a4ae;
-    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.8em;
+    margin-top: 20px;
 }
